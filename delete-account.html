@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account - BookRead</title>
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --border: #e5e7eb;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --danger-text: #991b1b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 20px auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .nav {
+      display: flex;
+      gap: 16px;
+      font-size: 14px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav a:hover,
+    .nav a.active {
+      color: var(--primary);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 24px;
+      margin-bottom: 10px;
+    }
+
+    p, li {
+      font-size: 15px;
+      color: #374151;
+      margin-bottom: 10px;
+    }
+
+    ol, ul {
+      padding-left: 20px;
+      margin-bottom: 16px;
+    }
+
+    .alert-box {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      color: var(--danger-text);
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      margin: 20px 0;
+    }
+
+    .form-box {
+      background: #f3f4f6;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-bottom: 14px;
+      font-family: inherit;
+    }
+
+    button {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-conditions.html">Terms & Conditions</a>
+      <a href="delete-account.html" class="active">Delete Account</a>
+    </nav>
+
+    <div class="badge">BOOKREAD / LEGAL</div>
+    <h1>Account & Data Deletion Request</h1>
+    <p class="subtitle">Developer: Nishant More · App: BookRead</p>
+
+    <p>
+      We respect your privacy and give you full control over your personal data. You can request the permanent deletion of your <strong>BookRead</strong> account and all associated server-side data at any time.
+    </p>
+
+    <h2>How to Delete Your Account</h2>
+    <ol>
+      <li>Enter the registered email address associated with your BookRead account (Google Sign-In) in the form below and click <strong>Request Account Deletion</strong>, OR send an email directly to <a href="mailto:morenishant118@gmail.com">morenishant118@gmail.com</a> with the subject line <strong>"BookRead Account Deletion Request"</strong>.</li>
+      <li>Our team will verify your request and permanently delete your account data within <strong>7 business days</strong>.</li>
+      <li>You will receive a confirmation email once the deletion process is complete.</li>
+    </ol>
+
+    <h2>What Data Will Be Deleted?</h2>
+    <ul>
+      <li><strong>Account Information:</strong> Your account name, email address, and profile details linked via Google Sign-In / Firebase Authentication.</li>
+      <li><strong>Library & Synced Data:</strong> Uploaded books, cover images, reading progress, bookmarks, highlights, and notes stored on our servers.</li>
+    </ul>
+
+    <h2>Local Device Data</h2>
+    <p>
+      Files and preferences stored locally on your device are not automatically removed remotely. You can clear them anytime by signing out from the <strong>Profile</strong> screen, clearing app data in Android Settings, or uninstalling the BookRead app.
+    </p>
+
+    <div class="alert-box">
+      <strong>Note:</strong> Once your account is deleted, all synced reading progress and uploaded library files will be permanently erased and cannot be recovered.
+    </div>
+
+    <div class="form-box">
+      <form onsubmit="sendDeletionEmail(event)">
+        <label for="email">Registered Email Address *</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+
+        <label for="reason">Additional Details (Optional)</label>
+        <textarea id="reason" rows="3" placeholder="Any specific notes or reason for deletion..."></textarea>
+
+        <button type="submit">Request Account Deletion</button>
+      </form>
+    </div>
+
+    <div class="footer">
+      BookRead · Legal Information · Contact: morenishant118@gmail.com
+    </div>
+  </div>
+
+  <script>
+    function sendDeletionEmail(e) {
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const reason = document.getElementById('reason').value.trim();
+      const subject = encodeURIComponent('BookRead Account Deletion Request');
+      const body = encodeURIComponent(
+        `Hello Nishant,\n\nPlease permanently delete my BookRead account and all associated server data.\n\nRegistered Email: ${email}\nAdditional Notes: ${reason || 'N/A'}\n\nThank you.`
+      );
+      window.location.href = `mailto:morenishant118@gmail.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
