@@ -4,60 +4,112 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Privacy Policy | Preminer</title>
+    <title>Privacy Policy | BookRead</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
-        <div><strong>PREMINER / LEGAL</strong>
+        <div><strong>BOOKREAD / LEGAL</strong>
             <nav><a href="index.html">Home</a><a href="privacy-policy.html">Privacy Policy</a><a
                     href="terms-and-conditions.html">Terms &amp; Conditions</a></nav>
         </div>
     </header>
     <main>
         <h1>Privacy Policy</h1>
-        <p>Effective date: [PUBLICATION DATE]</p>
-        <p class="notice"><strong>Draft:</strong> Replace all bracketed fields and verify actual app practices before
-            publishing. Remove this notice only after review.</p>
+        <p>Effective date: December 11, 2026</p>
+
         <h2>1. Who we are</h2>
-        <p>Preminer is a book reading application operated by [DEVELOPER NAME]. This policy explains how information is
-            handled when you use the app.</p>
+        <p>BookRead (<code>app.bookread.reader</code>) is a book reading and audio narration application operated by
+            Nishant More. This policy explains how information is handled when you use the app.</p>
+
         <h2>2. Information and permissions</h2>
-        <p>Depending on the features enabled in the released app, information may include account name, email address
-            and authentication identifiers; books or documents you select; reading progress, bookmarks and preferences;
-            and technical diagnostics. Confirm which of these are actually collected before publishing. File access
-            should be limited to the files you choose. This policy does not authorize unnecessary permissions.</p>
+        <p>Depending on the features you use in BookRead, the app may process the following information:</p>
+        <ul>
+            <li><strong>Account information:</strong> If you sign in with Google, we receive your Google account ID,
+                display name, email address, and profile photo URL. If you sign in or create a local profile with an
+                email or username, your display name, email, and session identifier are stored locally on your device.
+            </li>
+            <li><strong>User-selected books and images:</strong> Only the EPUB, PDF, CBZ, or TXT files and cover images
+                that you explicitly select using the system file picker for reading or uploading.</li>
+            <li><strong>Reading activity and preferences:</strong> Reading progress (percentage, page number, and EPUB
+                CFI location), bookmarks, highlights, notes, downloaded offline content, and reader preferences.</li>
+            <li><strong>App permissions:</strong> BookRead requests <code>INTERNET</code> (to fetch books, sync reading
+                state, and load legal pages), <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>, and
+                <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (to keep audio narration playing smoothly),
+                <code>POST_NOTIFICATIONS</code> (for media playback controls and new-book alerts), and legacy
+                <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> (on older Android versions only,
+                strictly for user-initiated file picking and downloads).</li>
+        </ul>
+
         <h2>3. How information is used</h2>
-        <p>Information is used as applicable to provide authentication, display and manage books, maintain reading
-            preferences, deliver audio features, troubleshoot problems, protect the service and respond to support
-            requests.</p>
-        <h2>4. Books, PDF, EPUB and audio</h2>
-        <p>[DESCRIBE WHETHER BOOK FILES, EXTRACTED TEXT AND GENERATED AUDIO REMAIN ON DEVICE OR ARE UPLOADED, WHERE THEY
-            ARE STORED, AND WHETHER THIRD-PARTY TEXT-TO-SPEECH SERVICES RECEIVE THEM.] Only upload material you are
-            authorized to use.</p>
-        <h2>5. Third-party services and sharing</h2>
-        <p>[LIST ACTUAL AUTHENTICATION, HOSTING, STORAGE, ANALYTICS, CRASH REPORTING, ADVERTISING AND AUDIO PROVIDERS,
-            THEIR PURPOSES AND PRIVACY POLICY LINKS. STATE WHETHER DATA IS SOLD OR SHARED FOR ADVERTISING.] Information
-            may also be disclosed when legally required.</p>
-        <h2>6. Retention and deletion</h2>
-        <p>[STATE ACTUAL RETENTION PERIODS OR CRITERIA FOR EACH DATA TYPE, BACKUPS AND LEGAL EXCEPTIONS.] To request
-            deletion, contact [SUPPORT EMAIL]. [ADD WORKING ACCOUNT DELETION URL AND IN-APP DELETION STEPS IF ACCOUNTS
-            ARE SUPPORTED.]</p>
-        <h2>7. Security</h2>
-        <p>We aim to use reasonable safeguards appropriate to the information processed. No storage or transmission
-            method is completely secure. [VERIFY ACTUAL SECURITY PRACTICES.]</p>
-        <h2>8. Children and eligibility</h2>
-        <p>[STATE ACTUAL TARGET AGE GROUP, CHILDREN’S DATA PRACTICES AND ANY PARENTAL CONSENT PROCESS.]</p>
-        <h2>9. Your privacy choices and rights</h2>
-        <p>Depending on applicable law, you may request access, correction or deletion of personal information, or
-            withdraw consent where processing relies on consent. Contact [SUPPORT EMAIL] to exercise applicable rights.
+        <p>Information is used strictly to authenticate your session, display and manage your book catalog and uploads,
+            sync reading progress, bookmarks, and highlights, enable offline reading, deliver Text-to-Speech audio
+            narration, show playback/library notifications, maintain service security, and respond to support requests.
         </p>
+
+        <h2>4. Books, PDF, EPUB and audio</h2>
+        <p>Published catalog books are fetched from our backend server (<code>https://book.codetadka.online/api</code>).
+            If you upload a book or cover image, the selected file and its metadata (such as title, author, category,
+            language, and format) are uploaded to and stored on our backend server. When you download a book for offline
+            use, its content is stored locally in app-private storage on your device. Reading progress, bookmarks, and
+            highlights are saved locally on your device and synced with our backend server using your user identifier
+            (or as <code>guest</code> when not signed in).</p>
+        <p>Audio narration uses your device&rsquo;s built-in Text-to-Speech (TTS) engine alongside local background audio
+            playback. Text from the book you choose to listen to is passed to your device&rsquo;s configured system TTS
+            provider (for example, Google Speech Services on Android) to synthesize speech. Only upload or open material
+            you are authorized to use.</p>
+
+        <h2>5. Third-party services and sharing</h2>
+        <p>BookRead uses the following third-party services and infrastructure:</p>
+        <ul>
+            <li><strong>Google Sign-In &amp; Google Play Services (Google LLC):</strong> Used for optional Google
+                account authentication (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>).</li>
+            <li><strong>Firebase / Google Cloud Project:</strong> Used for OAuth client configuration and app identity
+                verification (<a href="https://firebase.google.com/support/privacy">Firebase Privacy Information</a>).
+            </li>
+            <li><strong>BookRead Backend Server (<code>book.codetadka.online</code>):</strong> Hosts the book catalog,
+                user-uploaded book files, and synced reading state, bookmarks, and highlights.</li>
+            <li><strong>Device System Text-to-Speech Engine:</strong> Processes narration text according to your
+                device&rsquo;s OS/TTS provider settings.</li>
+        </ul>
+        <p>BookRead does <strong>not</strong> include third-party advertising SDKs or behavioral analytics SDKs, and we
+            <strong>do not sell or share</strong> personal information for advertising. Information may be disclosed only
+            when required by applicable law.</p>
+
+        <h2>6. Retention and deletion</h2>
+        <p>Local session data, preferences, and offline-downloaded books remain on your device until you sign out, remove
+            offline downloads, clear app storage, or uninstall BookRead. Server-side reading state, bookmarks,
+            highlights, and uploaded books are retained while the content or account remains active on the service, or
+            until deletion is requested.</p>
+        <p>You can sign out at any time from the <strong>Profile</strong> screen inside the app. To request permanent
+            deletion of your account identifier, synced reading data, or uploaded books from our server, email
+            <a href="mailto:morenishant118@gmail.com">morenishant118@gmail.com</a> with your account email or user ID.
+            Verified deletion requests are processed within 30 days, subject to any legal retention obligations.</p>
+
+        <h2>7. Security</h2>
+        <p>We use HTTPS/TLS encryption for communications with our primary backend
+            (<code>https://book.codetadka.online/api</code>) and legal pages, and store local preferences and offline
+            book caches inside Android&rsquo;s app-private storage sandbox. However, no storage or transmission method
+            is 100% secure.</p>
+
+        <h2>8. Children and eligibility</h2>
+        <p>BookRead is intended for general audiences aged 13 and older (or the minimum age required in your country)
+            and is not directed at children under 13. We do not knowingly collect personal information from children
+            under 13. If you believe a child has provided personal data, please contact
+            <a href="mailto:morenishant118@gmail.com">morenishant118@gmail.com</a> so we can delete it.</p>
+
+        <h2>9. Your privacy choices and rights</h2>
+        <p>Depending on applicable law, you may request access, correction, or deletion of your personal information, or
+            withdraw consent where processing relies on consent. Contact
+            <a href="mailto:morenishant118@gmail.com">morenishant118@gmail.com</a> to exercise these rights.</p>
+
         <h2>10. Changes and contact</h2>
-        <p>We may update this policy as app features or legal requirements change. The effective date will be updated.
-            Contact [DEVELOPER NAME] at [SUPPORT EMAIL] for privacy questions.</p>
+        <p>We may update this policy as app features or legal requirements change, and the effective date above will be
+            updated accordingly. For privacy questions or support requests, contact Nishant More at
+            <a href="mailto:morenishant118@gmail.com">morenishant118@gmail.com</a>.</p>
     </main>
-    <footer>Preminer · Legal information</footer>
+    <footer>BookRead &middot; Legal information</footer>
 </body>
 
 </html>
